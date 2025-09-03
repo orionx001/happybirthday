@@ -1,0 +1,5 @@
+{
+  "name": "Happy Birthday Vanshika",
+  "description": "An interactive and animated birthday greeting card experience for Vanshika, built with React, Tailwind CSS, Three.js, and GSAP.",
+  "requestFramePermissions": []
+}
